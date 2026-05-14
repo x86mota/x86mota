@@ -1,16 +1,16 @@
-## Hi there 👋
+```bash
+#!/bin/bash
 
-<!--
-**x86mota/x86mota** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+function notice() {
+	local main_repo='https://codeberg.org/x86mota'
 
-Here are some ideas to get you started:
+	echo 'Despite maintaining this GitHub profile, my main space today is on Codeberg.'
+	echo "URL: ${main_repo}"
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    command -v xdg-open &> /dev/null && {
+        xdg-open "${main_repo}" &> /dev/null
+    }
+}
+
+notice
+```
